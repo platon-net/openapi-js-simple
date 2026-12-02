@@ -1,0 +1,13 @@
+{
+	"name": "@platon-net/openapi-js-simple",
+	"version": "1.0.0",
+	"description": "A minimal vanilla JavaScript OpenAPI client",
+	"type": "module",
+	"exports": "./src/API.js",
+	"files": ["src/API.js"],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/platon-net/openapi-js-simple.git"
+	}
+}
