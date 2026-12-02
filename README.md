@@ -8,6 +8,18 @@ Main implementation: `src/API.js`
 
 This project has no package dependencies.
 
+### Install from npm
+
+```bash
+npm i @platon-net/openapi-js-simple
+```
+
+```js
+import API from '@platon-net/openapi-js-simple';
+```
+
+### Add Manually
+
 1. Copy `src/API.js` into your project.
 2. Import it as an ES module.
 
